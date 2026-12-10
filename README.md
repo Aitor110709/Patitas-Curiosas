@@ -1,4 +1,4 @@
-# Patitas curiosas
+# Patitas curiosass
 ## Manuel Molina, Aitor Bustamante y Felipe Quiroga
 ### Clínica veterinaria
 La empresa se dedica al cuidado y mantenimiento del pelaje de cualquier tipo de mascota doméstica del usuario.
